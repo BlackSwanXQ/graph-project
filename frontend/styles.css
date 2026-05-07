@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    user-select: none;
+}
+
+body {
+    overflow: hidden;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.toolbar {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    background: white;
+    padding: 12px 16px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+    z-index: 1000;
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    border: 1px solid #e0e0e0;
+    background: rgba(255,255,255,0.95);
+}
+
+button {
+    padding: 8px 16px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    background: #0056b3;
+    transform: translateY(-1px);
+}
+
+button.danger {
+    background: #dc3545;
+}
+
+button.danger:hover {
+    background: #c82333;
+}
+
+button.success {
+    background: #28a745;
+}
+
+button.success:hover {
+    background: #218838;
+}
+
+#status {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: rgba(0,0,0,0.75);
+    color: white;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+    z-index: 1000;
+    font-family: monospace;
+}
+
+#infoPanel {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+    background: rgba(0,0,0,0.85);
+    color: white;
+    padding: 16px 20px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-family: monospace;
+    z-index: 1000;
+    display: none;
+    border-left: 4px solid #28a745;
+}
+
+#infoPanel.show {
+    display: block;
+}
+
+canvas {
+    display: block;
+    background: #f8f9fa;
+    cursor: default;
+}
+
+@media (max-width: 768px) {
+    .toolbar {
+        top: 10px;
+        left: 10px;
+        right: 10px;
+        padding: 8px 12px;
+    }
+    button {
+        padding: 6px 12px;
+        font-size: 12px;
+    }
+    #status {
+        top: 10px;
+        right: 10px;
+        font-size: 10px;
+    }
+    #infoPanel {
+        bottom: 10px;
+        left: 10px;
+        right: 10px;
+        padding: 12px;
+        font-size: 11px;
+    }
+}
